@@ -205,10 +205,10 @@
  Examples below use:  -i inventories/<org>/<env>/hosts
 
  0) Safe checks (change nothing)
-      ansible-playbook -i <inv>/hosts playbooks/mysql_configure_rhel789.yml \
+      ansible-playbook -i <inv>/hosts playbooks/mysql_configure.yml \
           -e target=<group> --syntax-check --ask-vault-pass
       ansible -i <inv>/hosts <group> -m ping -u ansible -k --ask-vault-pass
-      ansible-playbook -i <inv>/hosts playbooks/mysql_configure_rhel789.yml \
+      ansible-playbook -i <inv>/hosts playbooks/mysql_configure.yml \
           -e target=<group> -u ansible -k --ask-vault-pass --check --diff
     Notes: there is no --dry-run; the equivalent is --check. In check mode
     "command"/"shell" tasks are SKIPPED, so a --check of the initialize
@@ -216,7 +216,7 @@
     tasks that depend on earlier changes - that is not always a real error.
 
  1) Configure the OS  (user, directories, limits, THP, SELinux, my.cnf ...)
-      ansible-playbook -i <inv>/hosts playbooks/mysql_configure_rhel789.yml \
+      ansible-playbook -i <inv>/hosts playbooks/mysql_configure.yml \
           -e target=<group> -u ansible -k --ask-vault-pass
     It changes GRUB (transparent_hugepage=never) and disables SELinux:
     >>> REBOOT the hosts afterwards. <<<
@@ -234,7 +234,7 @@
       mysql_keyring_migration.yml  keyring plugin -> component
 
  Which configure playbook?
-   mysql_configure_rhel789.yml   USE THIS (RHEL 7/8/9). Has all fixes
+   mysql_configure.yml   USE THIS (RHEL 7/8/9). Has all fixes
                                  (bash shell, home dir ownership, my.cnf).
    mysql_configure_rhel89.yml    older and frozen, do NOT use (planned for
                                  removal). It lacks the my.cnf deploy, the
