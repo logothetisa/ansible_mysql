@@ -1,0 +1,12 @@
+---
+# Restart mysqld on the target hosts.
+# Usage: ansible-playbook -i inventories/<org>/<env>/hosts playbooks/mysql_restart.yml \
+#          -e target=<group|host> -u ansible -k --ask-vault-pass
+- name: Restart mysqld service
+  hosts: "{{ target }}"
+  become: true
+  gather_facts: false
+
+  tasks:
+    - name: Restart mysqld
+      ansible.builtin.include_tasks: "{{ playbook_dir }}/../tasks/restart_mysqld_service_task.yml"

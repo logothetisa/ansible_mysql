@@ -1,0 +1,12 @@
+---
+# Start mysqld on the target hosts.
+# Usage: ansible-playbook -i inventories/<org>/<env>/hosts playbooks/mysql_start.yml \
+#          -e target=<group|host> -u ansible -k --ask-vault-pass
+- name: Start mysqld service
+  hosts: "{{ target }}"
+  become: true
+  gather_facts: false
+
+  tasks:
+    - name: Start mysqld
+      ansible.builtin.include_tasks: "{{ playbook_dir }}/../tasks/start_mysqld_service_task.yml"

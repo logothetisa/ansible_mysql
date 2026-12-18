@@ -1,0 +1,12 @@
+---
+# Stop mysqld on the target hosts.
+# Usage: ansible-playbook -i inventories/<org>/<env>/hosts playbooks/mysql_stop.yml \
+#          -e target=<group|host> -u ansible -k --ask-vault-pass
+- name: Stop mysqld service
+  hosts: "{{ target }}"
+  become: true
+  gather_facts: false
+
+  tasks:
+    - name: Stop mysqld
+      ansible.builtin.include_tasks: "{{ playbook_dir }}/../tasks/stop_mysqld_service_task.yml"
