@@ -20,7 +20,7 @@
           UNSUPPORTED OS: {{ ansible_distribution }} {{ ansible_distribution_version }}
           (family: {{ ansible_os_family }}). This playbook requires a RedHat-compatible
           distribution (RHEL, CentOS, Rocky, AlmaLinux, Oracle Linux) with major
-          version greater than 7. Aborting.
+          version >= 7. Aborting.
         success_msg: >-
           Supported OS detected: {{ ansible_distribution }}
           {{ ansible_distribution_major_version }} ({{ ansible_os_family }}).

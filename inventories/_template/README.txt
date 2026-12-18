@@ -235,11 +235,6 @@
 
  Which configure playbook?
    mysql_configure.yml   USE THIS (RHEL 7/8/9). Has all fixes
-                                 (bash shell, home dir ownership, my.cnf).
-   mysql_configure_rhel89.yml    older and frozen, do NOT use (planned for
-                                 removal). It lacks the my.cnf deploy, the
-                                 bash shell/home ownership fixes, and needs
-                                 the community.general collection.
 
 
 =============================================================================
