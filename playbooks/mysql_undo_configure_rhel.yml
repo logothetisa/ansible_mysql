@@ -1,5 +1,5 @@
 ---
-- name: Undo MySQL 8.4.x Commercial configuration (keeps /opt/mysql base dir)
+- name: Undo MySQL configuration (keeps /opt/mysql base dir)
   hosts: "{{ target }}"
   become: true
   gather_facts: true

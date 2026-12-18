@@ -1,0 +1,4 @@
+---
+# File name must match the host name in "hosts" EXACTLY (case-sensitive)
+server_id: 3
+report_host: "mysql-host-03"

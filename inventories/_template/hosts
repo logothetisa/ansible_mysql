@@ -1,0 +1,7 @@
+# One line per host:  <host name><TAB>ansible_host=<IP>
+# The group name [mysql_servers] must match the folder group_vars/mysql_servers/
+# and is what you pass later as -e target=mysql_servers
+[mysql_servers]
+mysql-host-01	ansible_host=CHANGE_ME_IP
+mysql-host-02	ansible_host=CHANGE_ME_IP
+mysql-host-03	ansible_host=CHANGE_ME_IP

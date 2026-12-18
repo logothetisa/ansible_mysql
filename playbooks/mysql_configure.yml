@@ -1,5 +1,5 @@
 ---
-- name: Install and configure MySQL 8.4.x Commercial
+- name: Install and configure MySQL
   hosts: "{{ target }}"
   become: true                 # escalate to root (default become_user) for all tasks
   gather_facts: true

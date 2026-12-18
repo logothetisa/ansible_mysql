@@ -1,0 +1,8 @@
+# EXAMPLE ONLY - this file is ignored by Ansible (.example extension).
+# Create the real encrypted file with:
+#   ansible-vault create group_vars/mysql_servers/vault.yml
+# and put these two lines in it (vault_mysql_user MUST be root):
+vault_mysql_user: root
+vault_mysql_password: CHANGE_ME
+# Optional (recommended, see README section 6):
+# vault_keyring_password: CHANGE_ME
