@@ -1,0 +1,10 @@
+# ---  prefixed (templated values) ---
+innodb_buffer_pool_size: "50G"
+default_time_zone: "+00:00"
+sql_generate_invisible_primary_key: "ON"
+large_pages: "OFF"
+innodb_io_capacity: 1000
+innodb_io_capacity_max: 2500
+innodb_buffer_pool_instances: 16
+innodb_log_buffer_size: "32M"
+innodb_redo_log_capacity: "8G"
