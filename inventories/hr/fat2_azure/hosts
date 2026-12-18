@@ -1,4 +1,4 @@
 [mysql_servers]
 ilotInnoDB801-R	ansible_host=10.96.101.52
 ilotInnoDB802-R	ansible_host=10.96.101.63
-ilotinnodb803-R	ansible_host=10.96.101.65
+ilotInnodb803-R	ansible_host=10.96.101.65
