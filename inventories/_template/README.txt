@@ -233,8 +233,7 @@
       mysql_deploy_mycnf.yml    re-deploy my.cnf (backs up the old one first)
       mysql_keyring_migration.yml  keyring plugin -> component
 
- Which configure playbook?
-   mysql_configure.yml   USE THIS (RHEL 7/8/9). Has all fixes
+ Configure playbook: mysql_configure.yml (RHEL 7/8/9)
 
 
 =============================================================================
